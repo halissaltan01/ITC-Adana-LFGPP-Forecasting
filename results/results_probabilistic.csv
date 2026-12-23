@@ -1,0 +1,4 @@
+,PICP (90% Nominal),PINAW (%),Winkler Score
+Random Forest,90.24,27.19,0.4391
+SVM (RBF Kernel),55.05,17.55,0.8601
+Deep Transformer,47.34,4.809999942779541,0.8934000134468079

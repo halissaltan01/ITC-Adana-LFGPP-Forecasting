@@ -1,0 +1,4 @@
+,RMSE (MWh),MAE (MWh),sMAPE (%),R2,Train Time (s),Inference Time (s)
+Random Forest,0.1144,0.0621,14.25,0.7693,1.914,0.1444
+SVM (RBF Kernel),0.1608,0.1186,19.41,0.5443,4.053,1.3723
+Deep Transformer,0.1645,0.063,13.960000038146973,0.5272,158.574,8.5318
